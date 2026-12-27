@@ -1,0 +1,5 @@
+C99 replay parity summary (full archived record in results/parity_summary.txt and results/binary_audit.txt):
+FMA=0 hwsqrt=0 x87=0 libm=0
+PARITY_OK: -O0 == -O2 == UBSan byte-identical (--points, 4 points + crossing bracket), SHA-256 d8df0be69bc23139491963c7775073c1248c5d5ea8cfd4213d07009df7530903
+PARITY_OK: -O2 == UBSan byte-identical (--sabotage, 10/10 paired tests), SHA-256 95b5eaa37dd3695b0932910743fb992deae76690ed34c67bb8e65aa1d6efc8ff
+PARITY_OK: -O0 == -O2 == UBSan byte-identical (--boxes, 64/64 boxes across 16 shards), SHA-256 98422be2ed651aa57dce7ceeead24089d91197077df4133fdbc8e59ffe7ae54e

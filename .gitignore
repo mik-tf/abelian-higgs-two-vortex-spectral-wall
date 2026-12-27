@@ -1,0 +1,12 @@
+code/ah_cert_O0
+code/ah_cert_O2
+code/ah_cert_ub
+code/ah_gen_witness
+code/__pycache__/
+figures/__pycache__/
+results/shards_O2/
+results/parity/
+lean/.lake/
+*.aux
+*.log
+*.out

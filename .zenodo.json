@@ -1,0 +1,34 @@
+{
+  "title": "Certified Transverse Spectral Wall Threshold and Dipole Resonance for Two Planar Abelian-Higgs Vortices",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/abelian-higgs-two-vortex-spectral-wall",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We establish a computer-assisted proof of a unique, strictly transverse spectral wall threshold crossing and non-L^2 dipole threshold resonance for the critical-coupling planar Abelian-Higgs two-vortex Taubes family across the half-separation window d in [4/5, 8/5] = [0.8, 1.6] (full vortex separation 2d in [1.6, 3.2]). Subtracting the continuum edge 1 from the Class A scalar partner operator H_d = -Delta + |phi_d|^2 and restricting to the even-x, odd-y symmetry sector L^2_{eo}(R^2), we compactify the zero-energy Birman-Schwinger operator onto the unit disk D via the Cayley conformal map z = 3i(1-w)/(1+w). Across all 64 contiguous exact rational boxes [(64+j)/80, (65+j)/80] covering [4/5, 8/5], we certify that the top eigenvalue mu_1(d) is simple, uniformly separated from mu_2(d) &lt;= 0.316581 &lt; 1 by spectral gap mu_1(d) - mu_2(d) &gt;= 0.634844 &gt; 0.60, and strictly decreasing with uniform negative slope d(mu_1)/dd &lt;= -0.078892 &lt; -0.07 &lt; 0. Combined with exact rational point enclosures at 4/5, 8/5, 12626/10000, and 12628/10000, this proves a unique crossing mu_1(d_*) = 1 strictly enclosed in d_* in (1.2626, 1.2628) (full separation 2 d_* in (2.5252, 2.5256)), yielding exactly one subthreshold bound state on [4/5, d_*) and zero on [d_*, 8/5] in this sector. At d_*, symmetry annihilates the monopole and horizontal dipole moments while the certified upper half-plane vertical dipole moment satisfies c_*(d_*) &gt; 5.60 &gt; 0 (full-plane vertical dipole moment 2 c_*(d_*) &gt; 11.20 &gt; 0), proving a strictly nonzero y/r^2 tail failing L^2(R^2) integrability logarithmically and persisting under the Class A supersymmetric lift. The proof combines analytic elliptic-barrier and spectral bridges, a standalone zero-libm strict-C99 MXCSR directed-rounding certifier (zero FMA/hwsqrt/x87, byte-identical -O0/-O2/UBSan parity, 10/10 sabotage rejections), an independent 200-bit Arb and 50-digit mpmath cross-check, and a zero-sorry Lean 4.36.0 structural formalization (48/48 audited theorems).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Abelian-Higgs vortices",
+    "Taubes equation",
+    "spectral wall",
+    "threshold resonance",
+    "Birman-Schwinger operator",
+    "Cayley conformal map",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

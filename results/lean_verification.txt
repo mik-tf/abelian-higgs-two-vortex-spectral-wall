@@ -1,0 +1,74 @@
+=== LEAN SOURCE SHA-256 DIGESTS ===
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+9f2851f26391fbcab937989f422132b6fbf7fdcf4947d2884d8977d7fe213500  lakefile.toml
+373601e58c4a8d9b414c4c266ed051ba7e61e876ed7dd91f9c04bb970b8180bd  lake-manifest.json
+240ba3afc1524c6cf2c5429dd076e280db9501b165d5d06459c800c48ccec490  AbelianHiggsWall.lean
+d56d2c58eaef33accb38da162dac99098b87de888e00d96bd68855e15cb91861  AbelianHiggsWall/TaubesBarriers.lean
+5dc17250ad5a119a78956e5e77de22d2bda73e0c587a99589513269107c8cb24  AbelianHiggsWall/CayleyConformal.lean
+256768f7f7905e2d352da7fc8e5d48de47823b1a873e7725b9433c8c36f2a826  AbelianHiggsWall/SchurSpectral.lean
+022e37eb98083fde7357f3c05f58d1e6d5f4331fe84bf8cdab6f7cab4defb72f  AbelianHiggsWall/ThresholdCrossing.lean
+1d8becade201239e186c60e8e651b54c6d233238d15918f8ea8b5b982f78b2a2  AxiomsCheck.lean
+=== LEAN VERSION ===
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== LAKE BUILD ===
+✔ [2/12] Built AbelianHiggsWall.TaubesBarriers (8.0s)
+✔ [4/12] Built AbelianHiggsWall.SchurSpectral (5.7s)
+✔ [6/12] Built AbelianHiggsWall.CayleyConformal (5.8s)
+✔ [8/12] Built AbelianHiggsWall.ThresholdCrossing (7.3s)
+✔ [10/12] Built AbelianHiggsWall (4.7s)
+Build completed successfully (12 jobs).
+=== LEANCHECKER ===
+leanchecker AbelianHiggsWall.TaubesBarriers: PASS (exit 0)
+leanchecker AbelianHiggsWall.CayleyConformal: PASS (exit 0)
+leanchecker AbelianHiggsWall.SchurSpectral: PASS (exit 0)
+leanchecker AbelianHiggsWall.ThresholdCrossing: PASS (exit 0)
+leanchecker AbelianHiggsWall: PASS (exit 0)
+=== AXIOMS CHECK ===
+'AbelianHiggsWall.OrderedRing.add_zero' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.neg_add' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.mul_one' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.right_distrib' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.mul_zero' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.zero_mul' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.mul_neg' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.neg_mul' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.neg_neg' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.neg_add_eq' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.sub_self' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_le_add_right' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_lt_add_right' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_le_add' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_nonneg' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_pos' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.add_pos_of_nonneg_of_pos' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.lt_trans' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.sub_nonneg_of_le' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.le_of_sub_nonneg' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.neg_nonneg_of_nonpos' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.sq_nonneg' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.ofNat_pos' does not depend on any axioms
+'AbelianHiggsWall.OrderedRing.ofNat_nonneg' does not depend on any axioms
+'AbelianHiggsWall.taubes_subsolution_margin_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianHiggsWall.taubes_subsolution_margin_pos' does not depend on any axioms
+'AbelianHiggsWall.poly_barrier_laplacian_bound' depends on axioms: [propext]
+'AbelianHiggsWall.affine_min_endpoints' does not depend on any axioms
+'AbelianHiggsWall.cayley_radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianHiggsWall.cayley_inverse_jacobian_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelianHiggsWall.ladyzhenskaya_conformal_weight_bound' does not depend on any axioms
+'AbelianHiggsWall.cayley_reflection_symmetry' depends on axioms: [propext]
+'AbelianHiggsWall.schur_completion_of_square' does not depend on any axioms
+'AbelianHiggsWall.schur_complement_positivity' does not depend on any axioms
+'AbelianHiggsWall.rank1_deflation_vanishes_on_orth' does not depend on any axioms
+'AbelianHiggsWall.weyl_enclosure' does not depend on any axioms
+'AbelianHiggsWall.spectral_gap_implies_simple' does not depend on any axioms
+'AbelianHiggsWall.davis_kahan_negative_slope' does not depend on any axioms
+'AbelianHiggsWall.threshold_bracket_in_window' does not depend on any axioms
+'AbelianHiggsWall.rational_cover_32_contiguous' depends on axioms: [propext, Quot.sound]
+'AbelianHiggsWall.rational_cover_64_contiguous' depends on axioms: [propext, Quot.sound]
+'AbelianHiggsWall.piecewise_strictly_decreasing' does not depend on any axioms
+'AbelianHiggsWall.unique_crossing_of_strictly_decreasing' does not depend on any axioms
+'AbelianHiggsWall.crossing_localization_and_sign' does not depend on any axioms
+'AbelianHiggsWall.reflection_pair_cancels' does not depend on any axioms
+'AbelianHiggsWall.vertical_dipole_quadrant_sum' does not depend on any axioms
+'AbelianHiggsWall.vertical_dipole_pos' does not depend on any axioms
+'AbelianHiggsWall.main_two_vortex_spectral_wall_structure' does not depend on any axioms

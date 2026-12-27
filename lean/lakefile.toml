@@ -1,0 +1,6 @@
+name = "abelian_higgs_wall"
+version = "0.1.0"
+defaultTargets = ["AbelianHiggsWall"]
+
+[[lean_lib]]
+name = "AbelianHiggsWall"

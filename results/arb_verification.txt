@@ -1,0 +1,26 @@
+=== [1] RIGOROUS 200-BIT FLINT/ARB A PRIORI & BARRIER CHECKS ===
+  A priori t0 = [0.397253409052 +/- 2.50e-13]
+  (1 - e^-t0)/t0 = [0.825257432258 +/- 3.78e-13] > 0.85^2 = 0.7225 [PASS]
+  Vortex-core (-Delta Phi)/Phi at d=4/5: [0.5290875554 +/- 3.01e-11] > 0.40 [PASS]
+  Vortex-core (-Delta Phi)/Phi at d=12626/10000: [0.4959343709 +/- 3.98e-11] > 0.40 [PASS]
+  Vortex-core (-Delta Phi)/Phi at d=8/5: [0.5232482282 +/- 3.02e-11] > 0.40 [PASS]
+
+=== [2] INDEPENDENT 50-DIGIT MPMATH BESSEL-DIRICHLET SPECTRUM ===
+  All 46 Bessel zeros (M_BOX=18, M_PT=45 + next) verified: max |err| = 3.472e-15 [PASS]
+  Lam_next(M_BOX=18) = 152.241153542, Lam_next(M_PT=45) = 382.379895031
+
+=== [3] RIGOROUS 200-BIT FLINT/ARB 2D TAUBES PDE RESIDUAL & BOUNDARY AUDIT ===
+  Point 0 d=4/5: max |R_w| (64 pts) = [5.18265e-13 +/- 2.83e-19], |w_bar|_dOmega <= [3.02854e-16 +/- 3.20e-22] [PASS]
+  Point 1 d=8/5: max |R_w| (64 pts) = [3.94884e-11 +/- 3.68e-17], |w_bar|_dOmega <= [6.29775e-16 +/- 4.61e-22] [PASS]
+  Point 2 d=12626/10000: max |R_w| (64 pts) = [6.99325e-12 +/- 3.81e-18], |w_bar|_dOmega <= [3.84527e-16 +/- 4.81e-22] [PASS]
+  Point 3 d=12628/10000: max |R_w| (64 pts) = [6.99362e-12 +/- 2.21e-18], |w_bar|_dOmega <= [3.80472e-16 +/- 4.64e-22] [PASS]
+
+=== [4] INDEPENDENT HIGH-PRECISION CONFORMAL-DISK SPECTRAL CROSS-CHECK ===
+  Point 0 d=4/5: mu1=1.099500913598 (mu1-1=0.099501) mu2=0.29118407 gap=0.80831685 [PASS]
+  Point 1 d=8/5: mu1=0.921088995993 (mu1-1=-0.078911) mu2=0.25514441 gap=0.66594458 [PASS]
+  Point 2 d=12626/10000: mu1=1.000020340835 (mu1-1=2.0341e-5) mu2=0.26942466 gap=0.73059568 c*=5.651373171 [PASS]
+  Point 3 d=12628/10000: mu1=0.9999735519836 (mu1-1=-2.6448e-5) mu2=0.26941506 gap=0.73055849 c*=5.651154874 [PASS]
+  Secant threshold crossing: d_* = 1.26268694736 (2 d_* = 2.52537389471)
+  Local secant slope (endpoints 12626/10000, 12628/10000): -0.23394425 (< -0.15)
+
+ALL INDEPENDENT FLINT/ARB AND MPMATH SPOT CHECKS PASSED
