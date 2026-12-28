@@ -2,7 +2,7 @@
 title: "When a vortex vibration melts into empty space: the two-vortex Abelian-Higgs spectral wall"
 description: "A plain-language introduction to the certified transverse spectral wall threshold and dipole threshold resonance for two planar Abelian-Higgs vortices: how pulling a pair of magnetic flux tubes apart pushes an internal vibration smoothly into the radiation continuum at a unique critical half-separation in (1.2626, 1.2628), leaving behind a non-square-integrable dipole tail."
 author: "Michaël Perreault"
-date: "2026-12-27"
+date: "2026-12-28"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ header_title: "When a vortex vibration melts into empty space"
 
 **MSC 2020.** 35Q40 (primary); 35P05, 35P15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25703960](https://doi.org/10.5281/zenodo.25703960). This text is licensed under CC BY 4.0.*
 
 # Two vortices that feel no static force, yet talk through vibrations {#sec.vortices}
 

@@ -2,7 +2,7 @@
 title: "Certified Transverse Spectral Wall Threshold and Dipole Resonance for Two Planar Abelian-Higgs Vortices"
 description: "We prove that for critical planar two-vortex Abelian-Higgs fields on d in [4/5, 8/5], the even-x, odd-y Class A Birman-Schwinger top eigenvalue mu_1(d) (separated from mu_2 <= 0.316581 by gap >= 0.634844, slope <= -0.078892) crosses 1 uniquely at d_* in (1.2626, 1.2628) with dipole moment c_*(d_*) > 5.60."
 author: "Michaël Perreault"
-date: "2026-12-27"
+date: "2026-12-28"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35Q40 (primary); 35P05, 35P15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-27. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25703960](https://doi.org/10.5281/zenodo.25703960). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -565,7 +565,7 @@ The exact scope boundaries of Theorem \ref{thm:main} are as follows. First, uniq
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/abelian-higgs-two-vortex-spectral-wall; the archived DOI is added in version 1.0.1. The top-level `Makefile` provides the replay commands:
+The code and data are archived at https://github.com/mik-tf/abelian-higgs-two-vortex-spectral-wall (DOI: 10.5281/zenodo.25703960). The top-level `Makefile` provides the replay commands:
 
 ```text
 make build audit    # build -O0/-O2/UBSan; check 0 FMA/hwsqrt/libm

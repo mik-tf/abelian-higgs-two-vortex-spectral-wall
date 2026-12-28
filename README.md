@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-27. (DOI to be added)
+Version 1.0.1, 2026-12-28. (DOI: [10.5281/zenodo.25703960](https://doi.org/10.5281/zenodo.25703960))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703960.svg)](https://doi.org/10.5281/zenodo.25703960)
 
 We prove that for the critical-coupling planar two-vortex Taubes family on the half-separation window `d in [4/5, 8/5] = [0.8, 1.6]` (full vortex separation `2d in [1.6, 3.2]`), the zero-energy Birman-Schwinger operator `K_d` of the Class A scalar partner operator `H_d = -Delta + |phi_d|^2` restricted to the even-`x`, odd-`y` symmetry sector `L^2_{eo}(R^2)` has a simple top eigenvalue `mu_1(d)` uniformly separated from `mu_2(d) <= 0.316581 < 1` by spectral gap `>= 0.634844 > 0.60`, strictly decreasing with uniform slope `d(mu_1)/dd <= -0.078892 < -0.07 < 0`, and crossing `1` uniquely at `d_* in (12626/10000, 12628/10000) = (1.2626, 1.2628)` (full separation `2 d_* in (2.5252, 2.5256)`). At `d_*`, symmetry annihilates the monopole and horizontal dipole moments while direct interval certification over `[12626/10000, 12628/10000]` certifies the upper half-plane vertical dipole moment `c(d) in [5.603621, 5.698907] > 5.60 > 0` (full-plane dipole moment `P_y(d_*) = 2 c(d_*) > 11.20 > 0`), yielding a logarithmically non-`L^2` `y / r^2` threshold resonance tail whose modulus tail persists under the unit-frequency Class A supersymmetric lift.
 
@@ -45,7 +47,7 @@ make check-sums     # verify SHA-256 checksums in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Certified Transverse Spectral Wall Threshold and Dipole Resonance for Two Planar Abelian-Higgs Vortices*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Certified Transverse Spectral Wall Threshold and Dipole Resonance for Two Planar Abelian-Higgs Vortices*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
